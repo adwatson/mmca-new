@@ -1,0 +1,135 @@
+{
+	"head_title_base": "Meet Magento Canada",
+	"default_template": "template.php",
+	"url_base": "",
+	"pages": [
+		{
+			"internal_name": "home",
+			"title": "Meet Magento Canada 2025 | Magento &amp; Adobe Commerce Conference",
+			"meta_description": "Canada's Largest Magento &amp; Adobe Commerce Conference",
+			"content": "home-content.php"
+		},
+		{
+			"internal_name": "agenda",
+			"title": "2025 Agenda",
+			"meta_description": "Check out the agenda for Meet Magento Canada 2025.",
+			"content": "agenda-content.php"
+	
+		},
+		{
+			"internal_name": "about",
+			"title": "About Meet Magento Canada",
+			"meta_description": "Learn more about the premier Magento/Adobe Commerce event in Canada.",
+			"content": "about-content.php"
+	
+		},
+		{
+			"internal_name": "speakers",
+			"title": "2025 Speakers",
+			"meta_description": "Meet Magento Canada 2025 had an incredible array of talks by leading merchants, vendors and developers.",
+			"content": "speakers-content.php"
+	
+		},
+		{
+			"internal_name": "speakers2025",
+			"title": "2025 Speakers",
+			"meta_description": "Meet Magento Canada 2025 had an amazing, diverse lineup of experts covering all aspects of Magento, Adbobe Commerce and eCommerce in general.",
+			"content": "speakers2025-content.php"
+	
+		},
+		{
+			"internal_name": "speakers2023",
+			"title": "2023 Speakers",
+			"meta_description": "Meet Magento Canada 2023 had an amazing, diverse lineup of experts covering all aspects of Magento, Adbobe Commerce and eCommerce in general.",
+			"content": "speakers2023-content.php"
+	
+		},
+
+		{
+			"internal_name": "speak",
+			"title": "Speakers at MMCA",
+			"meta_description": "Here is your chance to speak at the largest Magento/Adobe-Commerce focused event in Canada - apply now!",
+			"content": "speak-content.php"
+	
+		},
+		{
+			"internal_name": "sponsors",
+			"title": "2025 Sponsors",
+			"meta_description": "Meet Magento Canada 2025 was supported by some of the biggest names in Magento/AdobeCommerce.",
+			"content": "sponsors-content.php"
+	
+		},
+		{
+			"internal_name": "gallery",
+			"title": "Gallery",
+			"meta_description": "Check out great pictures from past Meet Magento Canada events!",
+			"content": "gallery-content.php"
+		},
+		{
+			"internal_name": "about",
+			"title": "About the event",
+			"meta_description": "",
+			"content": "about-content.php"
+		},
+		{
+			"internal_name": "sponsor-now",
+			"title": "Sponsor MM26CA",
+			"meta_description": "Interested in sponsoring Meet Magento Canada 2026?",
+			"content": "sponsor-now-content.php"
+		},
+		{
+			"internal_name": "sponsor-submit",
+			"title": "Sponsor MM26CA",
+			"meta_description": "Thanks for your interest in sponsoring our event!",
+			"content": "sponsor-submit-content.php"
+		},
+		{
+			"internal_name": "venue",
+			"title": "Venue",
+			"meta_description": "",
+			"content": "venue-content.php"
+		},
+		{
+			"internal_name": "privacy-policy",
+			"title": "Privacy Policy",
+			"meta_description": "",
+			"content": "privacy-policy-content.php"
+		},
+		{
+			"internal_name": "code-of-conduct",
+			"title": "Code of Conduct",
+			"meta_description": "",
+			"content": "code-of-conduct-content.php"
+		},
+		{
+			"internal_name": "faq",
+			"title": "FAQ",
+			"meta_description": "",
+			"content": "faq-content.php"
+		},
+		{
+			"internal_name": "contact",
+			"title": "Contact Us",
+			"meta_description": "Have a question? Contact us here!",
+			"content": "contact-content.php"
+		},
+		{
+			"internal_name": "contact-submit",
+			"title": "Contact us",
+			"meta_description": "Thanks for your interest!",
+			"content": "contact-submit-content.php"
+		},
+		{
+			"internal_name": "terms",
+			"title": "Terms and Conditions",
+			"meta_description": "Terms and Conditions",
+			"content": "terms-content.php"
+		},
+		{
+			"internal_name": "tickets",
+			"title": "Tickets",
+			"meta_description": "Get your tickets to Meet Magento Canada",
+			"content": "tickets-content.php"
+		}
+	]
+}
