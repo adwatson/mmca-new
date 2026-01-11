@@ -1,0 +1,22 @@
+body { 
+	background-color: #000;
+	font-family: Inter, sans-serif;
+	color: #fff;
+}
+
+.outer-container { margin-top: 15px; }
+
+.red { color: #ff0100; }
+
+.navbar .logo { max-width: 400px; }
+.navbar a { 
+	color: #fff;
+	font-size: 16px;
+	font-weight: 700;
+	text-decoration: none;
+}
+.navbar a:hover { color: #ff0100; }
+
+.social-icons svg, .social-icons img { max-width: 25px; color: #fff; margin: 0 5px; }
+.social-icons svg:hover, .social-icons img:hover { color: #ff0100;  }
+

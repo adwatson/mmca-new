@@ -11,10 +11,15 @@
 		  <meta property="og:type" content="website">
 		  <meta content="summary_large_image" name="twitter:card">
 		  <meta content="width=device-width, initial-scale=1" name="viewport">
-		  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+		  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 		  <link href="css/main.css" rel="stylesheet" type="text/css">
 		  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
 		  <link href="images/webclip.png" rel="apple-touch-icon">
+
+		  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
+		  <script type="text/javascript">WebFont.load({  google: {    families: ["Inter:regular,500,600,700,800","Commissioner:regular,500,600,700,800,900"]  }});</script>
+
+
 		  <!--  Google Tag Manager  -->
 		  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -24,15 +29,16 @@
 		  <!--  End Google Tag Manager  -->
 		  <meta property="og:url" content="https://ca.meet-magento.com/">
 		  <link rel="canonical" href="https://ca.meet-magento.com/">
-
-		  <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+		  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 	</head>
 
   <body class="body">
   	<div class="outer-container">
-		<?php include("../includes/header.php"); ?>
 		<body>
-			<?= $page_content; ?>
+			<?php include("../includes/header.php"); ?>
+			<div class="main-content mt-4">
+				<?= $page_content; ?>
+			</div>
 			<?php include("../includes/footer.php"); ?>
 		</body>
 	</div>
